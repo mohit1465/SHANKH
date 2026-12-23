@@ -1,0 +1,1030 @@
+# **SHANKH: The Dawn of Kaliyuga**
+
+Indian Mythological Action-Adventure RPG · Game Design Document · V1.0
+
+Mohit, the strongest aspect of your concept is that it combines Indian mythology, divine powers, survival, emotional storytelling and exploration. The player's initial objective is to rescue innocent children, but gradually evolves into a much larger battle against the emerging darkness of Kaliyuga.
+
+I would develop this as a **cinematic, third-person, semi-open-world action-adventure game**, with interconnected biomes rather than an unnecessarily large open world.
+
+The story will be an original mythological fiction inspired by Indian scriptures, rather than a direct retelling.
+
+## **1. Game identity**
+
+| Property              | Description                                                |
+| --------------------- | ---------------------------------------------------------- |
+| Game name             | SHANKH: The Dawn of Kaliyuga                               |
+| Hindi name            | शंख: कलियुग का आरंभ                                        |
+| Genre                 | Action, Adventure, Mythological Fantasy                    |
+| Perspective           | Third-person                                               |
+| Game world            | Ancient Bharat                                             |
+| Game mode             | Single-player, story-driven                                |
+| Environment           | Semi-open world                                            |
+| Core mechanics        | Exploration, combat, survival, puzzles, divine powers      |
+| Target story duration | 15–20 hours                                                |
+| Target platform       | PC initially                                               |
+| Game engine           | Unreal Engine 5 or Unity                                   |
+| Emotional themes      | Dharma, sacrifice, responsibility, devotion and corruption |
+
+**Tagline:** When the age of darkness begins, Dharma must rise again.
+
+## **2. Core game experience**
+
+Every region introduces a new mystery, survival challenge, enemy ecosystem and divine ability.
+
+&#x20;             Try-On    &#x20;
+
+The player should feel like an ordinary human gradually becoming a powerful divine warrior, not someone who already possesses unlimited powers at the beginning.
+
+## **3. Mythological foundation**
+
+The white flying horse should be the most mysterious and important entity in the entire game.
+
+['Pegasus Flying Over Mountains' Poster, picture, metal print, paint by Tollaru | Displate](https://images.openai.com/static-rsc-4/u1IcdtKAAI0i4CWHaLiWk2_8F1jsUANA3NHybZevdnPgYCVKGh_eey8P6R-FQEuZ5u-JGtD41Q4SA_TaTpSQNPf6FhE_M3L3jDrakxqSEajciu1JDoN9eNhto5AR4z0DqaWVv94aSGpn27KATfjfgj7rHLOWsFz20kd8izvmOpI?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Devashva — देवाश्व**
+
+A celestial white horse that appears every year on Krishna Janmashtami. Its presence protects the forest from growing negative energies.
+
+In Hindu mythology, Devadatta is the divine horse associated with the future Kalki Avatar, who appears towards the end of Kaliyuga.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.uwa.edu.au\&sz=32)
+
+University of Western Australia+1
+
+
+
+In our fictional story, Devashva is a celestial guardian connected to that future prophecy. This allows us to build our own mythology without prematurely introducing Kalki Avatar.
+
+### **Why does the king want the horse?**
+
+Devashva possesses three extraordinary abilities:
+
+- **Kaal Shakti:** Resistance to the effects of time.
+- **Divya Prana:** An extraordinary source of divine energy.
+- **Lok Gaman:** The ability to travel between celestial and earthly realms.
+
+The king wants to absorb its divine energy, escape mortality and gain access to celestial realms.
+
+However, the horse cannot be summoned by force. Only the combined resonance of four ancient Shankhas can open its celestial gateway.
+
+## **4. Main characters**
+
+[Pin on आदिवासी भिल्ल राजा शौर्य वीर एकलव्य...](https://images.openai.com/static-rsc-4/oYOEs7sutBNGFbtC4Yn5gGePff_txkuIN_CifkN0FBvLjmEwWsmzgQBg_S1xjG35JcfXf0M8Suj4f8Buh8iUkAHL8HYPPM0q-gHjXWqGasUMWnM_bDmqwf7iB5-aVOTFsO38hxIiDmSDdLEh6ViGXpDBm1EOKCyxp4eJmdL5Gq4?purpose=inline)
+
+**Aaranyaveer (आरण्यवीर)**
+
+Main playable protagonist, aged 24.
+
+Raised in the forest, compassionate but courageous. The leader of the five disciples and the most advanced student of Baba.
+
+Weapons: Sword, bow and divine abilities.
+
+[서비스 | 한국 아가스티아 협회](https://images.openai.com/static-rsc-4/w7OaPg_-WeVAaMFrXvhBIs3uC6fC9NcYADVxo39LdwQdBJ2np6wwcc8mxeO-mbKjQo4MKW4E5Dm6yiV7mRIRXrwcqv3uWLRIzDxKK1nP4zNxJUPWA7EriDToWuG2OFHeJW3G2LihQnHWNwb1NzVkkp-YvcdFQWFxv7hYLahGTa4?purpose=inline)
+
+**Rishi Anant (ऋषि अनंत)**
+
+Known by everyone as Baba.
+
+A mysterious sage with extraordinary spiritual knowledge. He understands the celestial horse's true purpose and knows secrets about the king's past.
+
+[Divine Lessons from the Birth of Shree Krishna](https://images.openai.com/static-rsc-4/xwsN_JnLJVVkigWzcS7VlVTYI4P_3B4AKBioB1mbe2G7AdsCyKybISJAydeWsyWe2p2qu_AkLBnN94i5ul7LUq0yY34LDclTk79XT8xdquB2D7hFcbFUztHSSYjFJlNqtQHTDiq2uodKI9nZB_3z5MblkX8c6ekhpFYQrWQ0PlQ?purpose=inline)
+
+**Maharaj Rudrasen (महाराज रुद्रसेन)**
+
+The ruler of Vajragarh.
+
+Appears to be a powerful human emperor, but secretly carries the surviving essence of an ancient Asura.
+
+[Epic Warrior Character Design Midjourney Prompt | PromptBase](https://images.openai.com/static-rsc-4/ZyXuQWFHkLRKzn0PTrBGWxZSAt956W-gtpusPWFv7zAQaDh_qXOhOiKp6Oc-7K_D6shKTToqTra0YBmaTKWGT6x5fpme3ekVSLFMaMc8GTgzVOu9hSIsMNhc_iBNyv6IQju76NR2UQBk0ORKoHWBq9fv-V96C1jA42BRCtoumn4?purpose=inline)
+
+**Kaalnemi (कालनेमि)**
+
+The hidden identity of the antagonist.
+
+In Puranic traditions, Kaalnemi is associated with repeated conflicts against Vishnu and his rebirth as Kansa, who was killed by Krishna. This makes him a particularly suitable mythological inspiration for our villain.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.thesikhencyclopedia.com\&sz=32)
+
+The Sikh Encyclopedia+1
+
+
+
+### **The five disciples — Panch Sadhak**
+
+| Character   | Specialization   | Personality            |
+| ----------- | ---------------- | ---------------------- |
+| Aaranyaveer | Kaal Vidya       | Leader, courageous     |
+| Ishaan      | Antarman Samvaad | Intelligent, peaceful  |
+| Dhruv       | Divya Drishti    | Observant, disciplined |
+| Vedika      | Prana Vidya      | Compassionate, healer  |
+| Shaurya     | Raksha Kavach    | Powerful, protective   |
+
+All five travel to the Himalayas for Tapasya. However, only Aaranyaveer has completed enough of his training to return safely when Baba calls them.
+
+The remaining four become important supporting characters during the final chapters.
+
+## **5. The game world**
+
+Conceptual world map — fictional regions inspired by ancient Indian landscapes.
+
+&#x20;             Try-On    &#x20;
+
+[ആ​ലും മ​ധുക​വും പേ​രാ​ലും മാ​യു​മ്പോ​ൾ... | When Banyan, Mahua, and Peepal Fade | Madhyamam](https://images.openai.com/static-rsc-4/AYnXN_qaxgbucSvOn58sVyfqngpDwjbUier_oBxAlFAuDfY6L6cWNp156oKdCsObmKa494Lq8DBy8mavvp9vS7775RMhEDs9eeE9JIWFTdGw_6aXLPdRsQ_2sUqXkhOkPoYoOf6dkcaG-xutCcI23af-OzGJ7WviP0FT1ClTGlQ?purpose=inline)
+
+**Anantvan — अनंतवन**
+
+The protagonist's home. Dense forests, rivers, ancient trees, tribal settlements and Baba's Ashram.
+
+[The Sacred Sites of the Dalai Lama: Spiritual Places of Tibetan Buddhi](https://images.openai.com/static-rsc-4/o4Ea_1WKOwPO7jalIFp--52naoazo0oTRW491Kjlv0V264VtBKjelaty9iKmsio4Vz8kQ4NCizE1tHansCYa-yUZLwLgEGZCo1VdT1HBJiFFR5bQIe8nHdT-NTJ0Iwt-ceLBMPQqv2SM5zrQwpI9rzl9wdWJ5hGS9OYr62oYX0Y?purpose=inline)
+
+**Himtap — हिमतप**
+
+Himalayan training region with meditation caves, frozen rivers and ancient spiritual temples.
+
+[Ballad of Antara : Un nouvel action-RPG façon Souls-like annoncé, avec plusieurs personnages jouables et un modèle free-to-play](https://images.openai.com/static-rsc-4/Q38JaZNM1so06DN6dCz710zSFsX1OzfPUvRTjsLgDkfjVOhGAKqDtUtjYW8C0GdAwvcC-Dum_R6xWRRhDAgN-ma8-34R51Hy49Q0sJk7xBbi2TgTESXigpkkLY08LQt5KfSRVFWHDlXBREWE5FPanP2bqBld-x0banSZWo7JRPI?purpose=inline)
+
+**Vajragarh — वज्रगढ़**
+
+The king's fortified capital. Contains markets, royal palaces, underground prisons and secret ritual chambers.
+
+# **6. Complete storyline and playable chapters**
+
+## **ACT I — The beginning of darkness**
+
+### **Chapter 1: Ek Yug Ka Ant**
+
+[Explanation of Krishnavataram's Conclusion: Was the World’s End Triggered by Lord Krishna Following Gandhari’s Curse? | Zoom TV](https://images.openai.com/static-rsc-4/quB7H0QiZK01cHIXCGsJNB1j6Wf64hivwGBdTf3Ug4LwG_61u_igJAhVMtAcIgDOHNoHhogxqb5dzp3tHqdlWUdvhcNqR0J9DnwP-F2gNO_1L1L9sr7agNFL-J0Rj6GnjdmuF612xt12HEviJJPcr8lCA4lQ9HNShGqaScZcBZk?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Yudhishthira and Brothers Leave for the Forest with Krishna \[Section XXIII\]](https://images.openai.com/static-rsc-4/jlUKEW24xeinLsUNz4bhfrueqGYA0HPm_9IQ76jqO_J8n6TnpTHDCAvK3_S5SfQW19QTSDDx_0PqzUGRgn8OC2KwHZsjXsP118iDOgc_yuKYXVzXa5-I0UYg2YhmqUzi3PESWlfQjrSgNjejvIOQhcrb636oyam5cR-Bg1zCFV4?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Celebrate Navratri with Trees  – Grow Billion Trees](https://images.openai.com/static-rsc-4/dYD0hFC-VMjh53prQ57LIddeYZhSHZnbzW8K7f--enMgEATC9UtgKNRyv2CEGC3mjV_DpyBMNcH1BSXjJCgodVtkvLVSAegcFm19MfQDyj4eSoE7kPh8SXh1T9Ce_w1dHWYqEF6punRyeyoGxrAhyY6DAImlM5rFfOcs1Z9W7nM?purpose=inline)
+
+9
+
+&#x20;             Try-On    &#x20;
+
+**Opening cinematic — 2 minutes**
+
+The game opens shortly after Shri Krishna's departure from the earthly realm.
+
+The narrator says:
+
+> द्वापर का सूर्य अस्त हो चुका था। धर्म अभी जीवित था, परंतु अधर्म ने जन्म ले लिया था। एक नए युग का आरंभ हुआ — कलियुग।
+
+The camera travels across ancient Bharat before reaching Anantvan, several years later.
+
+The player takes control of Aaranyaveer.
+
+**Playable objectives:**
+
+- Explore the village and meet its inhabitants.
+- Learn movement, swimming, climbing and basic combat.
+- Gather resources for Janmashtami.
+- Help children decorate the village.
+- Participate in the evening celebration.
+
+**Ending cinematic:** The villagers sing devotional songs. Suddenly, the clouds separate and Devashva flies across the moonlit sky. Baba watches silently, knowing something the villagers do not.
+
+Duration: 30–40 minutes.
+
+### **Chapter 2: Panch Sadhak**
+
+Baba gathers his five disciples and instructs them to travel to the Himalayas.
+
+> शक्ति प्राप्त करना सरल है, वीर। किंतु उस शक्ति का सही उपयोग करना ही वास्तविक तपस्या है।
+
+**Gameplay:** The five companions travel together through forests, mountain passes and caves.
+
+The player learns hunting, crafting, campfire building, environmental survival and fighting wild creatures.
+
+### **Chapter 3: Himtap Ki Sadhana**
+
+[God Of War Meets Black Myth In New RPG](https://images.openai.com/static-rsc-4/8-xqD-hVOSXy8GhvCJfgcwkKZA79CaBuxS3GdURb1k1kCG0TmNwoezelQRKAdx3JYADwxHJPAdoSNOfVLXdCOap5UM4tgATJvE4mSiYy1w0aE46XRko8S4ppJQ7mH1aLwIydoXsaNFaYzqp5Cg_wXxHKHLxjM5uUpT6qMHXu9XI?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+["An ancient Indian sage sitting in deep meditation inside a Himalayan cave - SeaArt AI](https://images.openai.com/static-rsc-4/Z73KUUG9hbc-GJ2Z8qfWJQhKF4R0Qn-vG0gMeqZ2kZn5l7_mOUj0csUhgPXslLnOHMbfwEw-SOE9ZHNNUhVecSSKrwK90XTGiyUhLLA8WX7w8_NhYqQcGTSbBpzylXgRZG6GOB1uaexKNobI2Wyo4h8nLDSzfHJBIZ2UnZhk12g?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Enigmatis 3: The Shadow of Karkhala](https://images.openai.com/static-rsc-4/JDXjNBGx4_3lKWszWeJKItjs0vrpk5GUH1tzt6zX0C2O0yHtQyuW03kCVWeIq41W0cEOyKpkplw4vop4rqvW8cxtAGRx0Uq3SvDx5pIElQi56xQBAGTwaxITys0-B6nKQlM0ru2mhtGiUioaVaJVClrkR3Ro7fOWeasKH_Em4KE?purpose=inline)
+
+6
+
+&#x20;             Try-On    &#x20;
+
+The disciples reach an ancient Himalayan Ashram. Each begins a different spiritual training.
+
+A time-lapse cinematic shows months passing.
+
+The protagonist unlocks his three initial abilities:
+
+| Vidya            | Gameplay ability                       |
+| ---------------- | -------------------------------------- |
+| Antarman Samvaad | Communicate with Baba remotely         |
+| Sankat Bodh      | Sense nearby danger and hidden enemies |
+| Kaal Mandan      | Temporarily slow surrounding time      |
+
+The trials are fully playable. The player must demonstrate patience, concentration and combat discipline.
+
+## **ACT II — The king's ultimatum**
+
+### **Chapter 4: Anantvan Ka Vinash**
+
+[The Stories Behind the Lights. What Diwali’s Ancient Legends Really… | by Dr. Smita | ILLUMINATION | Medium](https://images.openai.com/static-rsc-4/6KmchwXmhCTTQEuvnQjwaWeHLKWeHeF-uB6XOx2AnSJNeuNGf-cfwuDxX6_vIR1VUPhgk3rGPiadrB3IISqPVZc5K1vS7EC4XivkPmm8W88zu6aQFzKABuDrjgBXSRujQwKlCb5_oMxhUjHZnnGWMr7lQZYfllc531iRn8rJIDQ?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Kantara Chapter 1: The many layers beyond the divinity of Panjurli and Guliga - India Today](https://images.openai.com/static-rsc-4/QlEJKmAy4XZ-pat4r_CWelTOru0PqXuJX9NinTaS-EJbaA7uB1u8KNIrAvXmk5_t4-SE0rezUKkt1fKA44jlJS3cATfwG3MZkj77XlPX1QTwImnYq5nTv2TNXwYYOvwz0v5zDWzgXIOHBO5rZhHE3zuZp6iJNVAk2_I9FwXfD8U?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Pertapaan Lawu, Kerajaan Wengker, dan Prasasti Daha: Sejarah Airlangga di Madiun–Ponorogo - Malang Times](https://images.openai.com/static-rsc-4/wZSDcQBgxLgxg14tAaUVizTynBjNsH9suStGFtsZg1VEMgrl3GlVy8A9hh_vl0ioZWrMoHDJYtKXuNYKxqL3bUkFiLsBvhi8e_-QmXY8Giau3SJ8N7HTJAfIh0o69yrAyT9OeOU0hbJ6XcfaYJRq1kKtfPo9g0TE7CWee8v5Yuo?purpose=inline)
+
+8
+
+&#x20;             Try-On    &#x20;
+
+One year after the disciples leave, Janmashtami returns.
+
+**Cinematic sequence:**
+
+Devashva appears in the sky. Suddenly, royal soldiers enter the forest. Maharaj Rudrasen orders them to capture the celestial horse.
+
+Baba intervenes, protecting Devashva using his spiritual powers.
+
+**Special playable sequence:** For approximately 5–10 minutes, the player controls Baba, using advanced defensive abilities against the soldiers.
+
+Devashva escapes. The furious king orders the capture of the village's children and gives Baba an ultimatum.
+
+> अगली बार वह अश्व मेरे सामने होना चाहिए। अन्यथा तुम्हारे बच्चे कभी इस वन में वापस नहीं आएंगे।
+
+### **Why can't Baba attack the king?**
+
+Years earlier, Baba made a sacred promise to the previous ruler of Vajragarh that he would never directly harm anyone of the royal bloodline.
+
+Rudrasen discovered this weakness.
+
+Baba can defend the villagers, but cannot directly harm the king. Breaking the vow would destroy the spiritual protection surrounding Anantvan.
+
+This gives Baba immense power without making the protagonist unnecessary.
+
+### **Chapter 5: Ghar Wapsi**
+
+While meditating in the Himalayas, Aaranyaveer hears Baba's voice through Antarman Samvaad.
+
+He returns alone.
+
+The player explores the damaged village, meets grieving families and discovers abandoned toys belonging to the children he met in Chapter 1.
+
+This creates a personal emotional connection to the rescue mission.
+
+### **Chapter 6: Raja Ki Shart**
+
+The protagonist enters Vajragarh and confronts Rudrasen.
+
+A short playable battle demonstrates the king's unnatural strength. The protagonist cannot defeat him at this stage.
+
+Rudrasen offers a deal:
+
+> दिव्य अश्व मुझे सौंप दो। तुम्हारे वन के सभी बच्चे तुम्हें वापस मिल जाएंगे।
+
+Aaranyaveer communicates with Baba, who reveals the secret of four ancient Shankhas.
+
+They were separated centuries ago so that no individual could independently open Devashva's celestial gateway.
+
+**The title appears:**
+
+# **SHANKH**
+
+THE DAWN OF KALIYUGA
+
+The main adventure officially begins.
+
+# **7. ACT III — The four divine realms**
+
+This will be the largest section of the game. Each region should take approximately 2–3 hours to complete.
+
+## **Realm I — Vayushikhar**
+
+[Ancient Architecture Scenery Artworks Midjourney Prompt | PromptBase](https://images.openai.com/static-rsc-4/J0Pd4NNNuy75uqWrrdBYetFqjoJiZZUtO7uwqAgFnEIgVyi1Bl-K1YY2ZtyQDQpmQXhRg8mcvQc9SRTqs_DCuVDCS_U2VDCudxI5_xB8x12QnXu0AzFWtoJBCUO7-ccx54SSfUTiEr1ueibSr_BVcxna90ihv-CYgCS4ZTSVhFA?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Quỷ La Sát đáng sợ trong thần thoại Ấn Độ thực chất là giống người cổ đã bị tuyệt chủng cách đây 4 vạn năm](https://images.openai.com/static-rsc-4/KmJCUqtVN-EVhjR63en1wf5-MtXS3NsKHMKcbSNuYHta3yrN9VEB-W7-Vvz9gbBptUX-173h2jQ4HZ4k_5v7syZxZwOn9h2_bRZG1Y_YiXoq8kN1Q7IcuC2OAbzBLU6xtDUp5FhR2KTrIz8aO12ZEHyZycXcunTi7X2aEQs83xo?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[A painting of a waterfall in a mountain with a small waterfall - SeaArt AI](https://images.openai.com/static-rsc-4/dEMil4UpgG7mur97rXj7TB0gXJL_Plhupe2eK7Od4K-e0AXW-rFoNYU-BIwOf3Md2HGXei1Bi9Tp2VSR4xMoQSq9LgdJupP0DxBZQ2fhVNomEMXJXg2-kJN--uFEj5OaEm-v50xre2D_LKBjG_4RYIrbQzhUax6tmIqUoOmNxyo?purpose=inline)
+
+9
+
+&#x20;             Try-On    &#x20;
+
+VAYU • वायु
+
+Chapter 7
+
+| Element    | Description                             |
+| ---------- | --------------------------------------- |
+| Biome      | Mountains and floating rocky formations |
+| Shankh     | Marut Shankh                            |
+| Boss       | Vayudansh                               |
+| Difficulty | Medium                                  |
+| Theme      | Fear and courage                        |
+
+**Exploration and survival:** Strong winds, unstable bridges, dangerous climbing sections, mountain predators and limited food resources.
+
+**Enemies:** Pavan Pishach, mountain wolves, corrupted eagles and wind spirits.
+
+**Mystery:** An abandoned civilization discovered how to manipulate air using sound. The player finds ancient inscriptions and rotates stone mechanisms to redirect wind through a temple.
+
+**Boss fight — Vayudansh:** A winged Daitya capable of creating whirlwinds. The player must ground the enemy by activating temple mechanisms before attacking.
+
+### **Unlocked power: Vayu Shakti**
+
+**Vayu Prahar**
+
+Push enemies backward.
+
+**Vayu Chhalang**
+
+Enhanced jumping and gliding.
+
+**Chakravaat**
+
+Create a small tornado.
+
+**Vayu Kavach**
+
+Deflect incoming projectiles.
+
+**Story discovery:** An inscription mentions that the celestial horse must never fall into the hands of a being seeking immortality.
+
+## **Realm II — Neeljal**
+
+[The Sunken City of Dwarka: Myth or Reality?](https://images.openai.com/static-rsc-4/HgALXgnwetvhA440ew2uuoLY3qhUiAk-14jqVNlBbtnLDFS6Y8XIkd2zbh1JsG-MgrjqOBe7KBhvNUuTk1cmVaIewsutpCn3vk-oWeAYPqerDF9YFe0Hyj9FGsLC1kEKKDlhbidA--kBJ2eBZa6jvsWuHAZIleoDbR6mQ2QKlPM?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[A hyper-realistic colossal sea serpent emerging from the dark depths of a ruined - SeaArt AI](https://images.openai.com/static-rsc-4/FBDEVyKzEXGMNwSOSr2G1kCFIHlEL5doMpAdjgfg_mwSiX_GIX4Lpl6XQ4VcEUX58zs4ZT6_iRNu7nXX-r9Kc3K4sTXkMEZ9azYsgBH5519mjnnnDQP7sNtdwm_jrvNaDXdt_RwA_jRUXDZsH91ffENLhH7nkGr61urAkrHwwF4?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Makara: Mythical Creatures - Mythical Encyclopedia](https://images.openai.com/static-rsc-4/18Ylgxs9GMWj6h-pEuMAfirscjKmDuyTd9j-uq9A7EFPFaKWGJlAcDHGbN3ReGCW74IqCPy6VyJ149DizwK2qqAzNWKquvwIkXQVgbSvXSPtcieOldxy34w-Y1wVR0Pkn_l0v-G9qpJC2fPZ93-LGHoLlfJr1LZ4lJC6CrM4VsQ?purpose=inline)
+
+11
+
+&#x20;             Try-On    &#x20;
+
+JAL • जल
+
+Chapter 8
+
+| Element    | Description                         |
+| ---------- | ----------------------------------- |
+| Biome      | Swamps, rivers and underwater ruins |
+| Shankh     | Varun Shankh                        |
+| Boss       | Jalasur                             |
+| Difficulty | Medium–High                         |
+| Theme      | Patience and adaptability           |
+
+**Exploration and survival:** Underwater oxygen management, poisonous swamps, heavy rainfall, dangerous currents and aquatic predators.
+
+**Enemies:** Corrupted Makara, Jal Pishach, venomous creatures and drowned warriors.
+
+**Mystery:** An ancient city disappeared beneath a lake. The player must redirect water through underground tunnels to reveal its temple.
+
+Previously acquired Vayu Shakti helps the player navigate flooded structures.
+
+**Boss fight — Jalasur:** A colossal aquatic Daitya that attacks from beneath the water. The battlefield changes as water levels rise and fall.
+
+### **Unlocked power: Jal Shakti**
+
+**Jal Prahar**
+
+Powerful water projectile.
+
+**Jal Shwas**
+
+Breathe underwater.
+
+**Prana Jal**
+
+Recover limited health.
+
+**Jal Kavach**
+
+Temporary protective barrier.
+
+**Story discovery:** Ancient records reveal a demon who survived through repeated manifestations and sought revenge against Vishnu.
+
+## **Realm III — Vidyutgiri**
+
+[Temple storm Images - Free Download on Magnific (formerly Freepik)](https://images.openai.com/static-rsc-4/bZ6iXqMr1mXP_dXOCRVU2JeW_IkUidrgTfI7-sh6ykyb26hwxJVh7gigNtRZnGovYfhyY1Q_w0nH7pzOmfbRoKkbQv7j9iGljNPG2fZ2h24gmfYCYc_ao9lLn_9sn_zrNQzmv0ZQvTeFAaOyJ1GSs0m96zx-achtFelk-5XRKqY?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Ragnarok Videos - HD and 4K to download | Freepik](https://images.openai.com/static-rsc-4/SqYlc6oQuy_80npHhtrFN82hHEUvKD4Fn7G_Duipyzze5uQIzNhnqKSL48ToRjDeFHAU0In0yXamxPIrTyTr_63J6deLvoGMUPQbnVKQ2fg2-Kxp6JZIU5v6XMnKCh-BdVgAw30fvprpdyzRb-Nb0_KFdJOpfB4NTzBq4xGUa58?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Temple storm Images - Free Download on Magnific (formerly Freepik)](https://images.openai.com/static-rsc-4/-KpAoTZdr5SK-FXOj4GA8ZBzIxp4sHhqMv4tX4Eh3GaoQJBgITHoY-IunrXc4OBUdtYRo2EpPUNcJO-MOhUMnEQXK8XO9dSoMQSGKmgdeyP1XrZB9JqXQ46wqP9nx7cNu0IsUg0j2UTfQyrNmvLZQVgQYeYV3-4BOPXKOE4U0h0?purpose=inline)
+
+10
+
+&#x20;             Try-On    &#x20;
+
+VIDYUT • विद्युत
+
+Chapter 9
+
+| Element    | Description                              |
+| ---------- | ---------------------------------------- |
+| Biome      | Thunderstorm mountains and ancient ruins |
+| Shankh     | Vajra Shankh                             |
+| Boss       | Vajradansh                               |
+| Difficulty | High                                     |
+| Theme      | Control and discipline                   |
+
+**Exploration and survival:** Lightning strikes, unstable terrain, electrical storms, darkness and powerful enemies.
+
+**Enemies:** Vajra Rakshak, corrupted stone guardians, thunder spirits and royal scouts.
+
+**Mystery:** The entire temple functions like an ancient energy circuit. The player must connect metallic structures and conduct lightning through water channels.
+
+**Boss fight — Vajradansh:** An enormous armored Daitya. Its armor must be weakened through environmental electricity before dealing significant damage.
+
+### **Unlocked power: Vidyut Shakti**
+
+**Vajra Prahar**
+
+Direct lightning attack.
+
+**Vidyut Gati**
+
+Extremely fast short dash.
+
+**Vajra Shrinkhala**
+
+Chain lightning between enemies.
+
+**Vajrastra**
+
+Electrically charged weapon.
+
+**Story discovery:** The player finds evidence connecting Rudrasen's royal soldiers to forbidden rituals and corrupted creatures.
+
+The protagonist begins questioning whether the king is human.
+
+## **Realm IV — Agnikund**
+
+[브런치](https://images.openai.com/static-rsc-4/TSWKNgV0Aru65TLmzLstf9qXuP01EsepuHOXouHSpHL3wviwWkKteEL9b7b4svmmA-cdCsE9aNgxnPs38tqcbLPEk1U_kF5EomLhERVzede5Em6JUhP82PAnN4TH12gNhf7A7AoXvo-ouKMf1sQblA9oI7qQs7WiPrxwpF9h2q4?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[AI Monster Generator: Create DnD Beasts & Game Assets -](https://images.openai.com/static-rsc-4/PQI0R_T8ENM8S-Y_wNvZEuEvcwBLevApTEdbbF1RJnMilp_KcqU1fkVvKIuVIoWIEthJFHF8h2BhwjPfP9aFfnBmn1YjaKY9GJmj3v34H_JMahrNtiMKV79HVLQozVAsGA-a2TZzRfvm097b4yAxnDJ9xNpmIxM0UwP4bN6peCA?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[JRPG Music by @sarumanca | Suno](https://images.openai.com/static-rsc-4/ciPAaisWiMUatI9AbRegODDcFpNM753xxuLo0Q65Iez_Jir-3OhMmhUhqqkScNxzH80_15ZgOXYhtFZ5gMyZYpE7-XtBZFMCdxrRVD5go9QdYY20h85a71eOK7JkAQabvyfWQkZxq7KIXMjpjEEVryhJ7_3s77q1JlPT6br7Eog?purpose=inline)
+
+11
+
+&#x20;             Try-On    &#x20;
+
+AGNI • अग्नि
+
+Chapter 10
+
+| Element    | Description                                               |
+| ---------- | --------------------------------------------------------- |
+| Biome      | Volcanic mountains, burnt forests and underground caverns |
+| Shankh     | Jwala Shankh                                              |
+| Boss       | Jwalasur                                                  |
+| Difficulty | Very High                                                 |
+| Theme      | Anger and self-control                                    |
+
+**Exploration and survival:** Extreme temperature, dehydration, poisonous gases, lava crossings and collapsing structures.
+
+Jal Shakti becomes essential for cooling surfaces and safely traversing heated environments.
+
+**Enemies:** Agni Pishach, lava guardians, ash crawlers and corrupted warriors.
+
+**Mystery:** The temple contains a hidden chamber documenting the history of Kaalnemi and the purpose of the four Shankhas.
+
+**Boss fight — Jwalasur:** A fire Daitya capable of transforming its surroundings. The protagonist must combine Jal, Vayu and Vidyut to defeat it.
+
+### **Unlocked power: Agni Shakti**
+
+**Agni Prahar**
+
+Launch a powerful fire attack.
+
+**Jwala Astra**
+
+Ignite the player's weapon.
+
+**Agni Chakra**
+
+Area-of-effect fire attack.
+
+**Agni Shuddhi**
+
+Purify corrupted objects.
+
+**Major cinematic:** The four Shankhas begin resonating. Aaranyaveer experiences a vision of Rudrasen's true identity.
+
+# **8. ACT IV — The revelation**
+
+## **Chapter 11: Kaalnemi Ka Satya**
+
+The protagonist returns to Baba with all four Shankhas.
+
+Baba finally reveals what he knows.
+
+In our fictional continuation of mythology, after Kansa's destruction, a corrupted fragment of Kaalnemi's essence survived. Following Krishna's departure, it entered the body of Rudrasen and gradually consumed his consciousness.
+
+The king wants Devashva because its divine energy could allow him to create a permanent physical manifestation.
+
+He intends to establish an immortal empire during Kaliyuga and disrupt the future prophecy associated with Kalki.
+
+The protagonist realizes that delivering Devashva will put far more lives at risk.
+
+> **Aaranyaveer:** यदि मैं अश्व नहीं लाया, तो बच्चे मारे जाएंगे। और यदि मैं उसे ले आया, तो संसार संकट में पड़ जाएगा।
+>
+> **Baba:** यही धर्म की सबसे कठिन परीक्षा है, पुत्र। जब दोनों मार्ग विनाश की ओर जाते हों, तब अपना तीसरा मार्ग स्वयं बनाना पड़ता है।
+
+## **Chapter 12: Panch Sadhakon Ka Milan**
+
+The remaining disciples return from the Himalayas.
+
+Each has completed their respective spiritual training.
+
+The protagonist develops a plan in which four disciples will sound the four Shankhas from designated positions around the celestial gateway, while he infiltrates the royal palace.
+
+The Shankhas will summon Devashva, but the horse will not be surrendered.
+
+The companions assist the protagonist through telepathic communication, healing and protective barriers.
+
+# **9. ACT V — The final battle**
+
+## **Chapter 13: Vajragarh Ka Yuddh**
+
+[Epic Battle Scene: Jarasandha vs Shishupal | AI Art Generator | Easy-Peasy.AI](https://images.openai.com/static-rsc-4/qDbfVv3TXw1rUuGWh5E8VRUh-4N-KEffRdqJAOLYE1gih1QUD9qh4yD29Ltz3mke_m3Ir0dzUxO8hQF6NByCi-kaKtsupWKHKVdy9Zx3ORU3rTSy4O2sHxbdebSona05iTP0bmqLjcRz52z-0bYP840zpVYwGRdvp-LltrnKAFA?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Cycle of Dharma - Directional Shooter by Jabali AI](https://images.openai.com/static-rsc-4/XIaWUN3SESsDGAVkeTmXPxh8MpUwOwh8cLpLqBaBRLZrUpS8orWbJ7ZZ3LY0-rJTTFte5TZ6sQDtFIPb_eNiRGOlAHsk3KjCrJdx6JgQW_hPV41oW3x2NjIQIWNGlSA7hlx1r1q1_xfjCTcrMLX7fDiuHx2A95oikTBrGtWHvBk?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Bhima: The Pralaya Titan  – Vikramaditya](https://images.openai.com/static-rsc-4/iHLNu1sx28rVO33PJA3iw_brIGjgZ7mG-UWGn4HVUJKlUEM4Zup3h7vXHL2rtZbKqjuoZnUq85MIADTXHF37voVfs-FgCtrXxMn4t79jOtASl8sNQrWyC4zn8kmbs8Ys8uL8_ARJzMNzdAqPEDgA63p3KYmmKPSuLeBvzssyArs?purpose=inline)
+
+12
+
+&#x20;             Try-On    &#x20;
+
+The player returns to Vajragarh.
+
+**Gameplay structure:** Stealth infiltration, underground prison exploration, environmental puzzles, combat against royal guards and corrupted creatures.
+
+The protagonist discovers the children are being held beneath the palace, near the chamber where Rudrasen intends to absorb Devashva's energy.
+
+The four disciples help open the escape route, while Aaranyaveer confronts the king.
+
+## **Chapter 14: Kaalnemi — The final boss**
+
+[Bhima: The Pralaya Titan  – Vikramaditya](https://images.openai.com/static-rsc-4/iHLNu1sx28rVO33PJA3iw_brIGjgZ7mG-UWGn4HVUJKlUEM4Zup3h7vXHL2rtZbKqjuoZnUq85MIADTXHF37voVfs-FgCtrXxMn4t79jOtASl8sNQrWyC4zn8kmbs8Ys8uL8_ARJzMNzdAqPEDgA63p3KYmmKPSuLeBvzssyArs?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Phase 1 — Maharaj Rudrasen**
+
+Human appearance. Powerful sword attacks, unnatural strength and teleportation-like movements.
+
+**Phase 2 — Asura Awakening**
+
+His true demonic form emerges. The player combines the four elemental abilities to destroy his protective armor.
+
+**Phase 3 — Kaalnemi**
+
+The palace begins collapsing. Kaalnemi attempts to absorb the celestial horse's energy. All acquired abilities and spiritual skills become essential.
+
+The final battle should not be won simply because the protagonist has more power.
+
+The player must use each element strategically, while protecting Devashva and preventing the corruption from spreading.
+
+### **Chapter 15: Dharma Ki Vijay**
+
+**Final cinematic:**
+
+Aaranyaveer defeats Rudrasen's corrupted manifestation. Kaalnemi's essence is sealed rather than permanently destroyed.
+
+The children return to Anantvan.
+
+Devashva approaches Aaranyaveer, lowers its head and acknowledges him before disappearing into the celestial realm.
+
+Several months later, Janmashtami returns.
+
+The villagers celebrate again. Baba and Aaranyaveer watch the sky.
+
+> कलियुग का अंत अभी दूर है। परंतु जब तक धर्म के लिए खड़े होने वाले जीवित हैं, अधर्म कभी पूर्ण विजय प्राप्त नहीं कर सकता।
+
+The camera moves towards the Himalayas.
+
+Deep underground, an ancient symbol begins glowing.
+
+**End credits.**
+
+This leaves room for a sequel without ending Kaliyuga prematurely.
+
+# **10. Core gameplay systems**
+
+## **Combat system**
+
+The combat should combine responsive melee combat, archery and elemental abilities.
+
+[Talwar — The Mansfield Collection](https://images.openai.com/static-rsc-4/GHE-X6jk2_GSgIeB06t_MdDhXqPbFbItWc1cwvyFnBgT672c8rzSPIkehHalZ-JRvzev6eRagDvQgS90eHQA9JTubi_hJyB2gce2AnitQAdqbp0f2QGzyvn5ZQ-oTdjWU3R1iPM6ukwWSgWwQ55UnlcjzKBJW52H8vyMmOomnls?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Khadga — Sword**
+
+Balanced melee combat, parry and combos.
+
+[Pin on Indo-Persian archery equipment](https://images.openai.com/static-rsc-4/6tb6ru6aSTCFYvhdhAJ1ReddZUIYd7_AVlobvhbLnJZB6Y7y_ejoc0ycrnEoqu_YM7Npun9o4gZ4D6g__aep-JH0vvL5ThaUxixwvAOfu63K9qhabG2UDEA6tBSzufnf2JzbAS-47rC8PgGurDyNFbuhIa0ogGQ1SRAmCMQ5wbY?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Dhanush — Bow**
+
+Ranged attacks, hunting and elemental arrows.
+
+[spear Meaning: Synonyms, Examples & Definition](https://images.openai.com/static-rsc-4/DCpXojadb0ZU3miIV7mt9rYNQQVyDaCuBT5EJACnDBUIxgDSY_EtRIobbuVfqYc5-mGzHOSoO57uVpmYKwY1qbKuDyaXmAPHcdOQ6HVGLHsW6mj-XNkdh5Z2TNJrYy2pMDCIkon6zbjdvX6-XfhP6LDEPkkYgfpYwdp_aEsssIA?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Bhala — Spear**
+
+Extended attack range and heavy thrusts.
+
+[Five Elements | पंच तत्व कौन से हैं | Hindu Dharma Ke Panch Tatva](https://images.openai.com/static-rsc-4/w9Nobeenmk3F-kaqGJg5uCxY1_9I0B0LrBvr98IArTX81Orl2614_Y0IKpvh20M6rWI9KIa0gVGkGdKcN6Uj4ckhnVJY55wSuQiWyaYE8Kdr0ybwylu2iWyUjvNJX91FSrckUKdf87_TwO9-9_ipP1iPBrozUA71YvpqoTSmfyM?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Divya Shakti**
+
+Elemental attacks and special combinations.
+
+### **Elemental combination system**
+
+This could become the game's signature mechanic.
+
+| Combination   | Result                     |
+| ------------- | -------------------------- |
+| Vayu + Agni   | Fire tornado               |
+| Jal + Vidyut  | Electrified water field    |
+| Agni + Jal    | Steam cloud for stealth    |
+| Vayu + Vidyut | Lightning storm            |
+| Vayu + Jal    | High-pressure water attack |
+| Agni + Vidyut | Explosive energy strike    |
+| All four      | Chaturtattva Prahar        |
+
+The same powers must also be useful outside combat, ensuring they feel like genuine progression rather than additional weapons.
+
+## **Spiritual powers**
+
+Kaal VidyaSankat BodhAntarman
+
+**Kaal Mandan — Time manipulation**
+
+Slow enemies and environmental movement for a short duration.
+
+| Level    | Duration  |
+| -------- | --------- |
+| Initial  | 3 seconds |
+| Advanced | 5 seconds |
+| Master   | 8 seconds |
+
+&#x20;             Try-On    &#x20;
+
+## **Survival system**
+
+Survival should add tension without becoming unnecessarily repetitive.
+
+| Mechanic    | Function                                 |
+| ----------- | ---------------------------------------- |
+| Health      | Physical condition                       |
+| Stamina     | Running, climbing, dodging and attacking |
+| Prana       | Spiritual energy required for powers     |
+| Hunger      | Affects stamina recovery                 |
+| Temperature | Region-specific environmental damage     |
+| Oxygen      | Underwater exploration                   |
+| Meditation  | Restores Prana and acts as a checkpoint  |
+| Crafting    | Arrows, medicine, food and equipment     |
+| Campfire    | Cooking, resting and warmth              |
+| Day/Night   | Changes enemy activity and visibility    |
+
+Survival requirements should become less restrictive as the player acquires divine powers.
+
+For example, Jal Shakti removes ordinary underwater oxygen restrictions, while Agni Shakti improves resistance to extreme heat.
+
+# **11. Enemy ecosystem**
+
+[The Flesh-Eaters: Ancient Pisachas in Hindu Mythology That Still Hunt Among Us (Part 1) - Backyard Drunkard](https://images.openai.com/static-rsc-4/XuA--BQUkD9hDbaZGuIICwdaxeQ_W5LJMuejG1Uz8aOZKORCa5R03YB23fopQMxKCXoSw7TvNv4LLXGBpI0bHKLV-bdjzhR6k5HeO5VzDw7W7-rwgNb17HQJ8tcpIKDWzA97TZuNzeb541BFJzgmlTh9-UNkvrq2NzQoEBkMllo?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Pishach**
+
+Night-time creatures that ambush the player.
+
+[ramayana-journey-portfolio](https://images.openai.com/static-rsc-4/RMj01Hko7C1OtEzBW5muzeXMeINX3sctZu5ZgjMZNrPzuE-Xpd1Wz-E5gzQEBDsr-U2IYwV8pZZgmqmNv-7wiHyvdFSTP-JGWHDNbOwEv8YXizxuIhP27El6jBf9UZvK9P5BKidnsg71vM85WIixw4wSSFGvExTJ7e8M5VLQDTQ?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Rakshasa**
+
+Heavy melee enemies with powerful attacks.
+
+[Balinese Carved Stone Statue of Rakasa covered with green moss.](https://images.openai.com/static-rsc-4/5OTfwyYCgTVargZSx6_wFTik_1ypATuS2-_MHFv34HHQRCCXGWlNckFTbrTYwCtsX_x3WdhmeZI3EEogoZa0gSgIN8lwArtur10lpeeiMcTiJW4cCOCy6bw_GkZGyowfsENqbIl1ARtfsTXgtdQ5-E0nF0S7hVAHm8BNCSWt77sFhbK2x-8zrKmQQGYTVngj?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Shila Rakshak**
+
+Ancient stone guardians protecting temples.
+
+[The Abyssal Serpent of Forgotten Ruins by Amon-the-Purple on DeviantArt](https://images.openai.com/static-rsc-4/ynt3XHNedZ5TOD4_UaVO1Q6VlrNVeS7Y4b34mkRNalH_jCd7QjUHbbuPrTq7O4y35Kp13KPRNtdkuQujfjMzCj4wUYIgFR2oeA85MVco5DcaItVIXjeHbTocqD4VOKxN5jHmZb27LB8lP-iQwgSCx1le_u6id4RBwNM4crGnRAA?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Vishsarpa**
+
+Poisonous serpentine creatures.
+
+[Vetala The Supernatural Spirits of Hindu Lore](https://images.openai.com/static-rsc-4/lW0M5U6_A-hs3RBJ-Lr_sR1Nf_Y3J04DJp7At7vcS37p00j3uqLi2Z28r9qEoxwto9POVUqWpqZBn8VSixn970FKWhEH5Q5V2kak7DvDomDNN7hZlGCmDZzGdu6q5qqU7gKXnzAqSOoREC_jfTw9ZAp3vPBwL4a3VmU5MWuW52A?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Vetala**
+
+Illusion-based supernatural enemies.
+
+[Day in the Chola court: 'Empire' a novel inspired by one of India's greatest kings](https://images.openai.com/static-rsc-4/RttY2HKs-zC1doHxBsffnl0bs8_ZxmXgo6T2RzDVmieIoD7u4pmgYBVrkTysWr6ySE68hnoDRpn804lQwELDxgT3I7Usq5ARgIKEfFhEblDf_EY-TGGDW2O_ag9FWHc5geBkiM9gWvD3JlfWCrQzu59EvoJ0XOJb15jG23CdUrI?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+**Raj Sainik**
+
+Organized human enemies serving Rudrasen.
+
+There should also be wildlife, optional minibosses and neutral creatures that do not automatically attack the protagonist.
+
+# **12. Player progression and skill tree**
+
+Four elemental skill branches unlocked through the main storyline.
+
+&#x20;             Try-On    &#x20;
+
+Experience points are called **Sadhana Points**.
+
+Players acquire them by defeating enemies, discovering temples, completing spiritual trials, helping villagers and solving mysteries.
+
+Additional upgrades include weapon proficiency, physical endurance, meditation mastery and elemental combinations.
+
+# **13. Art direction**
+
+[MALAYAAN // DJ & Santo - Game Developers Portfolio](https://images.openai.com/static-rsc-4/OPb5rj1_VWUQT0wDgT0AHkp5pqbk3w-H3GbrFp33jt7icSIMbOVWf2p-ecWR_WJeZbE0CNq-NpP-8zEn9b-7rIzllogafn6DArvdQRAyae-_5CQycvSa3dPQ-cYMLCJqxOOkH3HJxpkG5SkDiMSmG2ceZOhf_8ceot42jB8EOI0?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Pandav Ki Antim Yatra | Story.com](https://images.openai.com/static-rsc-4/rkGyIJ0ecWMdDTn0NZjgEVchsiNpn0wBhqHIn814WUXOkQUKGwiGv4VznVOVVva9As9QVBuwBIyr9nbg3mmqIq00SQU4XqXdFYsAxkqA3a9JP9gGKGsk6BLQp8O90Rk1g4ErsKgZSh9RTPCLU7UiFhqYvHfvBgYHmDg6TziNyfw?purpose=inline)
+
+&#x20;             Try-On    &#x20;
+
+[Prashna Upanishad: The Six Sacred Questions That Unlock Reality - Ancient Wisdom Story — Moolatattva](https://images.openai.com/static-rsc-4/FnchMV755XijETSv-xmeLZYvf-sNDvnPLbfMuQZWx-WcTSEKKrkoBgVs8pLP9wUdIhmFHWvdKSQSqVFy3MHZj3Eetljmv7yot8rXHFxifLhBPQslUK3g1pA0gRzvJGRGCFGKoEFs6IAlECLPAhk7IFV47_GShWZlxZ1KuyQCFKU?purpose=inline)
+
+16
+
+&#x20;             Try-On    &#x20;
+
+The visual direction should be grounded Indian mythological realism rather than generic European medieval fantasy.
+
+| Category      | Direction                                              |
+| ------------- | ------------------------------------------------------ |
+| Environment   | Realistic natural landscapes                           |
+| Architecture  | Ancient Indian temples, forts and caves                |
+| Characters    | Indian facial features and period-inspired clothing    |
+| Lighting      | Cinematic, natural and volumetric                      |
+| Divine powers | Glowing particles, controlled energy effects           |
+| Camera        | Third-person cinematic perspective                     |
+| Music         | Indian percussion, bansuri, shankh, orchestral strings |
+| Dialogues     | Hindi primary, English localization                    |
+| UI            | Minimal, ancient inscriptions and bronze accents       |
+
+Forest
+
+\#25372B
+
+Earth
+
+\#9C7950
+
+Divine
+
+\#D5B77D
+
+Darkness
+
+\#242127
+
+Sacred
+
+\#E3DCCB
+
+# **14. Game UI and HUD concept**
+
+**In-game HUD wireframe**
+
+Health, stamina and Prana at top-left. Objective at top-right. Elemental abilities at bottom-right. Quick inventory at bottom-left.
+
+&#x20;             Try-On    &#x20;
+
+The game should support a dynamic HUD that automatically hides during peaceful exploration and cinematic sequences.
+
+Other required screens: Main menu, save selection, inventory, equipment, skill tree, world map, quest journal, bestiary, pause menu and settings.
+
+# **15. Cinematic planning**
+
+| Cinematic                                 | Approx. duration |
+| ----------------------------------------- | ---------------- |
+| Krishna's departure and opening narration | 2 min            |
+| First appearance of Devashva              | 1.5 min          |
+| Baba sends the disciples                  | 2 min            |
+| Himalayan training montage                | 1.5 min          |
+| King attacks Anantvan                     | 3 min            |
+| Children captured                         | 2 min            |
+| Protagonist returns home                  | 2 min            |
+| King's ultimatum                          | 3 min            |
+| Revelation of the four Shankhas           | 2 min            |
+| Four elemental acquisition sequences      | 4 min            |
+| Kaalnemi identity revelation              | 3 min            |
+| Reunion of the disciples                  | 2 min            |
+| Final transformation                      | 2 min            |
+| Final victory and ending                  | 4 min            |
+| Post-credit sequence                      | 30 sec           |
+| **Total**                                 | **34.5 min**     |
+
+Additional conversations should happen in-engine during gameplay, reducing unnecessary interruptions.
+
+# **16. Game development strategy**
+
+Given your existing experience with Unity, Blender, graphic design and generative AI, we can develop this independently in stages rather than attempting the entire game immediately.
+
+ENGINE OPTION 01
+
+# **Unity**
+
+URP
+
+Better suited to your existing experience and initial prototype.
+
+ENGINE OPTION 02
+
+# **Unreal Engine**
+
+UE5
+
+Strong cinematic and high-fidelity environment capabilities.
+
+I would start with Unity URP, particularly considering your previously mentioned GTX 1650-class hardware.
+
+## **Development roadmap**
+
+**01**
+
+**Pre-production**
+
+2–4 weeks
+
+Finalize GDD, story, characters, world map, mechanics and visual identity.
+
+**02**
+
+**Core prototype**
+
+4–8 weeks
+
+Movement, camera, combat, enemy AI, inventory and Prana system.
+
+**03**
+
+**Vertical slice**
+
+8–12 weeks
+
+Build one polished biome, temple, boss and elemental ability.
+
+**04**
+
+**World production**
+
+6–12+ months
+
+Remaining biomes, quests, enemies, characters and cutscenes.
+
+**05**
+
+**Polishing and testing**
+
+2–4+ months
+
+Optimization, balancing, sound, localization and bug fixing.
+
+These are rough planning estimates, not guaranteed production timelines. A polished 15–20-hour game at this visual ambition could require several years for a solo developer.
+
+## **17. Our first playable demo**
+
+Instead of building all seven regions, the first milestone should be a **20–30-minute vertical slice of Vayushikhar**.
+
+### **Vertical slice development checklist**
+
+0/14
+
+Third-person character controller
+
+Cinematic camera system
+
+Sword and bow combat
+
+Health, stamina and Prana
+
+Three basic enemy types
+
+Kaal Mandan ability
+
+Antarman communication
+
+Mountain environment
+
+Wind-based temple puzzle
+
+Vayudansh boss battle
+
+Marut Shankh acquisition
+
+Vayu Shakti unlock
+
+Save and checkpoint system
+
+Complete HUD and menus
+
+# **18. Final game overview**
+
+Main chapters
+
+# **15**
+
+Major regions
+
+# **7**
+
+Elemental powers
+
+# **4**
+
+Spiritual powers
+
+# **3**
+
+Major boss encounters
+
+# **5**
+
+Elemental combinations
+
+# **7**
+
+Target cinematic duration
+
+# **35 min**
+
+Target playtime
+
+# **15–20h**
+
+The game title, character names, fictional mythology, progression order and production scope are my proposed creative decisions. They are not yet finalized. The four elemental Daityas and Devashva's specific powers are original fictional additions, not claims taken from Hindu scriptures.
+
+**Our next development sequence should be:**
+
+Story and screenplay → Character design → World design → Combat mechanics → Technical architecture → Playable prototype → Full game production.
+
+The central identity of SHANKH should remain clear throughout development: an Indian mythological adventure where divine powers are earned through Tapasya, mastered through exploration and ultimately used to protect Dharma.

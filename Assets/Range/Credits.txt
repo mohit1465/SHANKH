@@ -1,0 +1,47 @@
+Low Poly Soldier -Free by manoeldarochadeoliveira
+https://sketchfab.com/3d-models/low-poly-soldier-free-739772a9b0f14feeb4a4f1b45dadf4e3
+Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+Adapted for Frontier. Converted the rig, selected body and accessories, baked four movement clips and added procedural hand posing.
+Terrain textures by Poly Haven, CC0
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/aerial_grass_rock
+https://polyhaven.com/a/rocky_terrain_02
+
+
+Animated models adapted to mesh pose cycles, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Animated Zombie Cop Running Loop / LasquetiSpice / CC Attribution
+https://sketchfab.com/3d-models/cd221e2b23b14798abf3afb2f31c123b
+
+Animated Injured Zombie Crawling Loop / LasquetiSpice / CC Attribution
+https://sketchfab.com/3d-models/92e32f2303fa4a339590c243fd6c505a
+
+Zombie Hazmat / LxNazarov / CC Attribution
+https://sketchfab.com/3d-models/49b3b4307f6a4d2386fdb02354158d04
+
+Kenney Car Kit 3.1, CC0, resegmented panels, wheels and cabins. https://kenney.nl/assets/car-kit
+Quaternius Animated Characters, CC0. Converted and reposed infected walk cycles.
+204 https://models.codelove.in/models/q-animated-characters-zombie-female/
+205 https://models.codelove.in/models/q-animated-characters-zombie-male/
+206 https://models.codelove.in/models/q-animated-characters-chef-male/
+207 https://models.codelove.in/models/q-animated-characters-doctor-male-old/
+208 https://models.codelove.in/models/q-animated-characters-worker-male/
+209 https://models.codelove.in/models/q-animated-characters-suit-male/
+210 https://models.codelove.in/models/q-animated-characters-soldier-male/
+211 https://models.codelove.in/models/q-animated-characters-cowboy-male/
+212 https://models.codelove.in/models/q-animated-characters-casual-male/
+213 https://models.codelove.in/models/q-animated-characters-doctor-male-young/
+216 https://models.codelove.in/models/q-animated-characters-worker-female/
+217 https://models.codelove.in/models/q-animated-characters-soldier-female/
+218 https://models.codelove.in/models/q-animated-characters-casual3-female/
+219 https://models.codelove.in/models/q-animated-characters-old-classy-female/
+220 https://models.codelove.in/models/q-animated-characters-suit-female/
+221 https://models.codelove.in/models/q-animated-characters-chef-female/
+222 https://models.codelove.in/models/q-animated-characters-blue-soldier-male/
+
+Animals by Quaternius (CC0 1.0). Adapted pose samples and materials.
+https://models.codelove.in/models/q-animals-2-wolf/
+https://models.codelove.in/models/q-animals-2-dog/
+https://models.codelove.in/models/q-animals-red-fox/
+https://models.codelove.in/models/q-animals-2-cat/
+
+Residents 306-313 and 316-322 use the corresponding Quaternius characters listed above (source ID + 100), original walk poses, outfit palettes and pack mounts. RangeAudio.py generates the new sound variations.
